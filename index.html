@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppsStudios - Repositorio de Listas</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            border: 2px solid #00ffff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px #00ffff;
+        }
+        h1 { color: #00ffff; text-shadow: 0 0 10px #00ffff; }
+        p { color: #ccc; margin-bottom: 30px; }
+        .btn-copy {
+            background-color: #00ffff;
+            color: #000;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        .btn-copy:hover {
+            box-shadow: 0 0 30px #00ffff;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AppsStudios</h1>
+        <p>Repositorio técnico de enlaces públicos.</p>
+        
+        <button class="btn-copy" onclick="copyToClipboard('https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/lista.m3u')">
+            COPIAR ENLACE M3U
+        </button>
+
+        <p style="font-size: 12px; margin-top: 20px; color: #666;">
+            Solo compartimos enlaces encontrados en internet. No almacenamos contenido.
+        </p>
+    </div>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(function() {
+                alert('¡Enlace copiado con éxito! Pégalo en tu reproductor.');
+            }, function(err) {
+                console.error('Error al copiar: ', err);
+            });
+        }
+    </script>
+</body>
+</html>
